@@ -9,7 +9,7 @@ Ik noteer per cyclus. Vaak doorlopen we elke week één cyclus door de code-revi
 
 ### Analyseren 
 
-1. De eerste stap is NodeJS downloaden. Ik heb versie 20.11.0 gedownload op [https://nodejs.org/en]
+1. De eerste stap is NodeJS downloaden. Ik heb versie 20.11.0 gedownload op [link](https://nodejs.org/en)
 
 
 
