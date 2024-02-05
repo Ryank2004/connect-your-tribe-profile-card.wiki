@@ -5,7 +5,7 @@ Deze wiki heeft een iteratieve structuur. Dit houd in dat ik alle dev-lifecycles
 Ik noteer per cyclus. Vaak doorlopen we elke week één cyclus door de code-reviews die zich vrijdag plaatsvinden.
 
 
-## Cyclus 1
+## Cyclus 1 - 5/2/2024
 
 ### Analyseren 
 
