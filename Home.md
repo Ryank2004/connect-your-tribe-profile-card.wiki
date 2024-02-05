@@ -33,6 +33,18 @@ In de bouwfase zet ik mijn eerdere visitekaartje over naar Node.
 Met deze HTML verbind je eigenlijk de andere HTML files.
 
 
+### Testen
+
+In de testfase kijk ik kort of mijn visitekaartje nu werkt met Node.
+
+1. Ik start mijn visitekaartje op door in de terminal ``` npm start ``` uit te voeren. Daarna open ik de [localhost](http://localhost:8000/) en krijg mijn werkende visitekaartje te zien.
+2. Na alles gecheckt te hebben zet ik mijn server uit door ``` ^c ``` in te voeren.
+
+### Evaluatie
+
+Tijdens de presentatie over NodeJS schrok ik een klein beetje, maar had ik er ook wel zin in. Ik had niet verwacht dat ik dit zo snel begreep. Ik ben erg tevreden over de eerste stap met NodeJS en ben benieuw wat nog zal komen.
+
+
 
 
 
