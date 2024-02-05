@@ -21,6 +21,17 @@ In de analyse fase moet ik uitzoeken hoe ik NodeJS installeer en toepas.
 
 In de bouwfase zet ik mijn eerdere visitekaartje over naar Node.
 
+1. Ik heb als eerste mijn stylesheet en content overgezet naar mijn Node code.
+2. Ik begreep gelijk hoe ze de HTML hadden opgesplitst. Ik heb de HTML van mijn visitekaartje opgesplitst en overgezet. <br>
+
+```html 
+
+<%- include('./partials/head') %>
+
+```
+
+Met deze HTML verbind je eigenlijk de andere HTML files.
+
 
 
 
