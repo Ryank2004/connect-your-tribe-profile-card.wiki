@@ -75,6 +75,12 @@ Allemaal niet super spannend. Het koppelen van de data heb ik als volgt gedaan:
 
 Normaal schrijf je data.name maar dat hoeft in mijn code niet. Dit komt door deze regel code:
 ```const { data } = await fetchJson('https://fdnd.directus.app/items/person/20')```
+Door { } om data te zetten hoef je dit niet meer in je HTML te gebruiken. Erg handig.
+
+### Integreren 
+
+Als met een server werkt zoals NodeJS kan je je website niet via Github Pages live zetten. Dit moet via Cyclick.
+Op de website van Cyclick heb ik mijn Github account gekoppeld en kon ik kiezen welke repository ik live wou zetten. Na er een gekozen te hebben maakt Cyclick een live URL aan. Nu kan ik ook pushen op Github en word het gelijk aangepast op de Cyclick link.
 
 
 
