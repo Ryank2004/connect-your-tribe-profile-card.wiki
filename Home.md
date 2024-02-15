@@ -44,6 +44,41 @@ In de testfase kijk ik kort of mijn visitekaartje nu werkt met Node.
 
 Tijdens de presentatie over NodeJS schrok ik een klein beetje, maar had ik er ook wel zin in. Ik had niet verwacht dat ik dit zo snel begreep. Ik ben erg tevreden over de eerste stap met NodeJS en ben benieuw wat nog zal komen.
 
+## Cyclus 2 7/2/2024
+
+### Analyseren
+
+We moeten ons visitekaartje opnieuw ontwerpen. We gaan hiervoor de data gebruiken uit de whois FDND API.
+Ik wil niet teveel knutselen met mijn visitekaartje, dus ik zal meer kijken naar het verwerken van de data.
+
+### Ontwerpen
+
+Ik heb een ontwerp getekend voor een paar nieuwe kleuren en een nieuwe achterkant. Op de achterkant zal de informatie komen te staan uit de database. Het jammere is dat ik mijn ontwerp ben vergeten op school en nu niet hier in kan zetten. Het is gelukkig een simpel design dat ik uit mijn hoofd kan maken.
+
+### Bouwen
+
+Voor het bouwen heb ik dus wat CSS aangepast voor wat nieuwe kleuren. Ook heb ik een nieuwe font er ingezet. 
+Allemaal niet super spannend. Het koppelen van de data heb ik als volgt gedaan:
+
+```HTML 
+
+<div class="card">
+    <div class="front">
+          <h1><%= name %> <%= surname %></h1>
+              <p>Frontend designer en developer</p>
+    <div class="front-image-container">
+       <img src="<%= avatar %>" alt="profielfoto"> 
+    </div>
+  </div>
+
+```
+
+Normaal schrijf je data.name maar dat hoeft in mijn code niet. Dit komt door deze regel code:
+```const { data } = await fetchJson('https://fdnd.directus.app/items/person/20')```
+
+
+
+
 
 
 
